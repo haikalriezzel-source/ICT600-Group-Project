@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400">
+  <rect width="600" height="400" fill="#e6f3f2"/>
+  <circle cx="485" cy="85" r="95" fill="#d0eae7"/>
+  <circle cx="105" cy="335" r="85" fill="#f7e3ea" opacity="0.8"/>
+  <ellipse cx="305" cy="315" rx="150" ry="20" fill="#cbe2e0"/>
+  <!-- Cute Minimalist Racket -->
+  <g transform="translate(245,180) rotate(-26)">
+    <ellipse cx="0" cy="-65" rx="52" ry="66" fill="#fffdf9" fill-opacity="0.7" stroke="#5b405d" stroke-width="8"/>
+    <line x1="-44" y1="-65" x2="44" y2="-65" stroke="#b9d6d3" stroke-width="2.5"/>
+    <line x1="-40" y1="-38" x2="40" y2="-38" stroke="#b9d6d3" stroke-width="2.5"/>
+    <line x1="-40" y1="-92" x2="40" y2="-92" stroke="#b9d6d3" stroke-width="2.5"/>
+    <line x1="0" y1="-128" x2="0" y2="-2" stroke="#b9d6d3" stroke-width="2.5"/>
+    <line x1="-22" y1="-120" x2="-22" y2="-10" stroke="#b9d6d3" stroke-width="2.5"/>
+    <line x1="22" y1="-120" x2="22" y2="-10" stroke="#b9d6d3" stroke-width="2.5"/>
+    <line x1="0" y1="2" x2="0" y2="85" stroke="#5b405d" stroke-width="8" stroke-linecap="round"/>
+    <rect x="-10" y="82" width="20" height="54" rx="10" fill="#e57a99" stroke="#5b405d" stroke-width="4"/>
+  </g>
+  <!-- Cute Shuttlecock -->
+  <g transform="translate(385,220) rotate(22)">
+    <path d="M -26 -54 L 0 0 L 26 -54 Q 0 -46 -26 -54 Z" fill="#fffdf9" stroke="#5b405d" stroke-width="4.5" stroke-linejoin="round"/>
+    <line x1="-10" y1="-50" x2="-3" y2="-8" stroke="#d9ccd6" stroke-width="2.5"/>
+    <line x1="10" y1="-50" x2="3" y2="-8" stroke="#d9ccd6" stroke-width="2.5"/>
+    <circle cx="0" cy="7" r="14" fill="#f0c265" stroke="#5b405d" stroke-width="4.5"/>
+  </g>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400">
+  <rect width="600" height="400" fill="#e5f4ec"/>
+  <circle cx="475" cy="95" r="92" fill="#d0ebdc"/>
+  <circle cx="115" cy="315" r="78" fill="#fbf0d5" opacity="0.85"/>
+  <ellipse cx="300" cy="316" rx="125" ry="20" fill="#cbe3d5"/>
+  <!-- Cute Minimalist Futsal Ball -->
+  <g transform="translate(300,185)">
+    <circle cx="0" cy="0" r="95" fill="#fffdf9" stroke="#5b405d" stroke-width="7"/>
+    <polygon points="0,-38 36,-12 22,30 -22,30 -36,-12" fill="#6ab59f" stroke="#5b405d" stroke-width="5" stroke-linejoin="round"/>
+    <line x1="0" y1="-38" x2="0" y2="-95" stroke="#5b405d" stroke-width="5"/>
+    <line x1="36" y1="-12" x2="90" y2="-30" stroke="#5b405d" stroke-width="5"/>
+    <line x1="22" y1="30" x2="58" y2="75" stroke="#5b405d" stroke-width="5"/>
+    <line x1="-22" y1="30" x2="-58" y2="75" stroke="#5b405d" stroke-width="5"/>
+    <line x1="-36" y1="-12" x2="-90" y2="-30" stroke="#5b405d" stroke-width="5"/>
+  </g>
+</svg>

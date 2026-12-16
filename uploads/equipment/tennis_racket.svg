@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400">
+  <rect width="600" height="400" fill="#eee8f7"/>
+  <circle cx="485" cy="95" r="90" fill="#e0d6f0"/>
+  <circle cx="120" cy="325" r="82" fill="#e3f4ec" opacity="0.8"/>
+  <ellipse cx="300" cy="318" rx="145" ry="18" fill="#d7cde7"/>
+  <!-- Cute Lilac Tennis Racket -->
+  <g transform="translate(255,190) rotate(-30)">
+    <ellipse cx="0" cy="-62" rx="58" ry="74" fill="#fffdf9" fill-opacity="0.72" stroke="#5b405d" stroke-width="8"/>
+    <line x1="-50" y1="-62" x2="50" y2="-62" stroke="#cbbbe6" stroke-width="2.5"/>
+    <line x1="-45" y1="-32" x2="45" y2="-32" stroke="#cbbbe6" stroke-width="2.5"/>
+    <line x1="-45" y1="-92" x2="45" y2="-92" stroke="#cbbbe6" stroke-width="2.5"/>
+    <line x1="0" y1="-132" x2="0" y2="8" stroke="#cbbbe6" stroke-width="2.5"/>
+    <line x1="-24" y1="-124" x2="-24" y2="0" stroke="#cbbbe6" stroke-width="2.5"/>
+    <line x1="24" y1="-124" x2="24" y2="0" stroke="#cbbbe6" stroke-width="2.5"/>
+    <path d="M -20 8 L 0 42 L 20 8" fill="none" stroke="#5b405d" stroke-width="7" stroke-linejoin="round"/>
+    <rect x="-11" y="40" width="22" height="76" rx="11" fill="#a890d3" stroke="#5b405d" stroke-width="4.5"/>
+  </g>
+  <!-- Cute Pastel Tennis Ball -->
+  <g transform="translate(392,232)">
+    <circle cx="0" cy="0" r="34" fill="#d9ec86" stroke="#5b405d" stroke-width="5.5"/>
+    <path d="M -25 -20 Q 0 0 -25 20" fill="none" stroke="#fffdf9" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 25 -20 Q 0 0 25 20" fill="none" stroke="#fffdf9" stroke-width="4" stroke-linecap="round"/>
+  </g>
+</svg>

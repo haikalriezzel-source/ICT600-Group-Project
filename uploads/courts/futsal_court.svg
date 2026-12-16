@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400">
+  <rect width="600" height="400" fill="#e7effb"/>
+  <circle cx="515" cy="70" r="78" fill="#d4e3f8"/>
+  <circle cx="85" cy="345" r="72" fill="#e5f4ec"/>
+  <!-- Cute Pastel Sky-Periwinkle Futsal Pitch -->
+  <rect x="52" y="56" width="496" height="288" rx="22" fill="#89aed9" stroke="#5b405d" stroke-width="6"/>
+  <line x1="300" y1="56" x2="300" y2="344" stroke="#fffdf9" stroke-width="3.5"/>
+  <circle cx="300" cy="200" r="46" fill="none" stroke="#fffdf9" stroke-width="3.5"/>
+  <circle cx="300" cy="200" r="6" fill="#fffdf9"/>
+  <path d="M 52 128 A 72 72 0 0 1 52 272" fill="#fffdf9" fill-opacity="0.22" stroke="#fffdf9" stroke-width="3.5"/>
+  <path d="M 548 128 A 72 72 0 0 0 548 272" fill="#fffdf9" fill-opacity="0.22" stroke="#fffdf9" stroke-width="3.5"/>
+  <rect x="38" y="168" width="14" height="64" rx="6" fill="#f0c265" stroke="#5b405d" stroke-width="4"/>
+  <rect x="548" y="168" width="14" height="64" rx="6" fill="#f0c265" stroke="#5b405d" stroke-width="4"/>
+</svg>

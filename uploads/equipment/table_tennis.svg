@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400">
+  <rect width="600" height="400" fill="#fbe6ed"/>
+  <circle cx="480" cy="95" r="88" fill="#f5d2df"/>
+  <circle cx="115" cy="325" r="80" fill="#fbf3dc" opacity="0.9"/>
+  <ellipse cx="300" cy="318" rx="130" ry="18" fill="#ebd0da"/>
+  <!-- Cute Blush Table Tennis Paddle -->
+  <g transform="translate(275,180) rotate(-25)">
+    <circle cx="0" cy="-22" r="76" fill="#eb7c9c" stroke="#5b405d" stroke-width="7"/>
+    <circle cx="-24" cy="-50" r="12" fill="#fffdf9" opacity="0.35"/>
+    <rect x="-15" y="48" width="30" height="76" rx="14" fill="#f0c265" stroke="#5b405d" stroke-width="6"/>
+  </g>
+  <circle cx="408" cy="142" r="24" fill="#fffdf9" stroke="#5b405d" stroke-width="5.5"/>
+</svg>

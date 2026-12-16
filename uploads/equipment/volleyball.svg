@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400">
+  <rect width="600" height="400" fill="#fbf3dc"/>
+  <circle cx="115" cy="95" r="88" fill="#f5e6bd"/>
+  <circle cx="485" cy="315" r="90" fill="#e3eefb" opacity="0.85"/>
+  <ellipse cx="300" cy="316" rx="125" ry="20" fill="#e8dab4"/>
+  <!-- Cute Butter & Sky Volleyball -->
+  <g transform="translate(300,185)">
+    <circle cx="0" cy="0" r="95" fill="#f5d17a" stroke="#5b405d" stroke-width="7"/>
+    <path d="M -78 -54 Q 0 0 -78 54" fill="none" stroke="#7ea8d9" stroke-width="22"/>
+    <path d="M 78 -54 Q 0 0 78 54" fill="none" stroke="#7ea8d9" stroke-width="22"/>
+    <circle cx="0" cy="0" r="95" fill="none" stroke="#5b405d" stroke-width="7"/>
+    <path d="M -46 -84 Q 0 -10 46 -84" fill="none" stroke="#5b405d" stroke-width="5"/>
+    <path d="M -46 84 Q 0 10 46 84" fill="none" stroke="#5b405d" stroke-width="5"/>
+    <path d="M -74 -58 Q -8 0 -74 58" fill="none" stroke="#5b405d" stroke-width="4.5"/>
+    <path d="M 74 -58 Q 8 0 74 58" fill="none" stroke="#5b405d" stroke-width="4.5"/>
+  </g>
+</svg>

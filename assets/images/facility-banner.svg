@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 360" width="1100" height="360">
+  <defs>
+    <linearGradient id="fb" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4e374f"/>
+      <stop offset="55%" stop-color="#806882"/>
+      <stop offset="100%" stop-color="#9e87a0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1100" height="360" rx="24" fill="url(#fb)"/>
+  <circle cx="960" cy="70" r="150" fill="#8fc1be" opacity="0.22"/>
+  <circle cx="150" cy="320" r="140" fill="#de6a8b" opacity="0.2"/>
+  <path d="M 80 260 Q 550 70 1020 260" fill="none" stroke="#f8f4ed" stroke-width="5" opacity="0.3"/>
+  <path d="M 140 280 Q 550 115 960 280" fill="none" stroke="#e9b95a" stroke-width="3" opacity="0.5"/>
+  <rect x="90" y="260" width="920" height="16" rx="8" fill="#f8f4ed" opacity="0.2"/>
+  <text x="80" y="135" font-family="Segoe UI, Arial, sans-serif" font-size="38" font-weight="800" fill="#f8f4ed">University Sports &amp; Recreation Centre</text>
+  <text x="80" y="178" font-family="Segoe UI, Arial, sans-serif" font-size="19" fill="#efe5ef">Indoor Badminton Halls • Hardwood Basketball Arena • Covered Futsal Pitches • Free Pro Gear</text>
+  <g transform="translate(80, 208)">
+    <rect width="195" height="38" rx="19" fill="#de6a8b"/>
+    <text x="26" y="24" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#ffffff">100% Free for Students</text>
+  </g>
+  <g transform="translate(290, 208)">
+    <rect width="215" height="38" rx="19" fill="#f8f4ed" fill-opacity="0.18"/>
+    <text x="22" y="24" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#f8f4ed">Instant Online Requests</text>
+  </g>
+</svg>
