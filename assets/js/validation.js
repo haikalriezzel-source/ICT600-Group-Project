@@ -31,6 +31,42 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   }
 
+  /* Topbar 3-Dot Account Dropdown Menu (Profile & Log out) */
+  const topbarDropdowns = document.querySelectorAll('[data-topbar-dropdown]');
+  if (topbarDropdowns.length > 0) {
+    const closeAllDropdowns = () => {
+      topbarDropdowns.forEach((dd) => {
+        dd.classList.remove('open');
+        const btn = dd.querySelector('[data-dropdown-toggle]');
+        if (btn) btn.setAttribute('aria-expanded', 'false');
+      });
+    };
+
+    topbarDropdowns.forEach((dd) => {
+      const btn = dd.querySelector('[data-dropdown-toggle]');
+      if (!btn) return;
+      btn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const willOpen = !dd.classList.contains('open');
+        closeAllDropdowns();
+        if (willOpen) {
+          dd.classList.add('open');
+          btn.setAttribute('aria-expanded', 'true');
+        }
+      });
+    });
+
+    document.addEventListener('click', (e) => {
+      if (!e.target.closest('[data-topbar-dropdown]')) {
+        closeAllDropdowns();
+      }
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeAllDropdowns();
+    });
+  }
+
   /* -----------------------------------------------------------------------
    * 2. Dismissible Flash Alerts
    * ----------------------------------------------------------------------- */
@@ -290,4 +326,70 @@ document.addEventListener('DOMContentLoaded', () => {
       if (e.target === backdrop) backdrop.classList.remove('open');
     });
   });
+
+  /* -----------------------------------------------------------------------
+   * 8. Logout Warning Notification Modal
+   * ----------------------------------------------------------------------- */
+  const logoutLinks = document.querySelectorAll('[data-logout-confirm], a[href$="logout.php"]');
+  if (logoutLinks.length > 0) {
+    let pendingLogoutUrl = '';
+    const logoutModal = document.createElement('div');
+    logoutModal.id = 'logoutWarningModal';
+    logoutModal.className = 'modal-backdrop';
+    logoutModal.setAttribute('role', 'alertdialog');
+    logoutModal.setAttribute('aria-modal', 'true');
+    logoutModal.setAttribute('aria-labelledby', 'logoutModalTitle');
+    logoutModal.innerHTML = `
+      <div class="modal-box logout-modal-box">
+        <div class="modal-body text-center">
+          <div class="logout-warning-icon" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path>
+              <line x1="12" y1="9" x2="12" y2="13"></line>
+              <line x1="12" y1="17" x2="12.01" y2="17"></line>
+            </svg>
+          </div>
+          <h3 id="logoutModalTitle" class="logout-modal-title">Log out of SportRent?</h3>
+          <p class="logout-modal-text">
+            Warning: You are about to end your current session. Any unsaved form changes will be lost and you will need to sign in again.
+          </p>
+          <div class="btn-group" style="justify-content: center; margin-top: 1.35rem;">
+            <button type="button" class="btn btn-outline" id="logoutCancelBtn">Cancel</button>
+            <a href="#" class="btn btn-danger" id="logoutConfirmBtn">Yes, Log Out</a>
+          </div>
+        </div>
+      </div>
+    `;
+    document.body.appendChild(logoutModal);
+
+    const cancelBtn = logoutModal.querySelector('#logoutCancelBtn');
+    const confirmBtn = logoutModal.querySelector('#logoutConfirmBtn');
+
+    const closeLogoutModal = () => {
+      logoutModal.classList.remove('open');
+      pendingLogoutUrl = '';
+    };
+
+    logoutLinks.forEach((link) => {
+      link.addEventListener('click', (e) => {
+        e.preventDefault();
+        const dd = link.closest('[data-topbar-dropdown]');
+        if (dd) dd.classList.remove('open');
+        pendingLogoutUrl = link.getAttribute('href') || 'logout.php';
+        confirmBtn.setAttribute('href', pendingLogoutUrl);
+        logoutModal.classList.add('open');
+        cancelBtn.focus();
+      });
+    });
+
+    cancelBtn.addEventListener('click', closeLogoutModal);
+    logoutModal.addEventListener('click', (e) => {
+      if (e.target === logoutModal) closeLogoutModal();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && logoutModal.classList.contains('open')) {
+        closeLogoutModal();
+      }
+    });
+  }
 });

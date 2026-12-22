@@ -495,6 +495,57 @@ body.has-app-shell {
   border: 2px solid var(--cream-pure);
 }
 
+.topbar-dropdown {
+  position: relative;
+}
+
+.topbar-dropdown-menu {
+  position: absolute;
+  top: calc(100% + 10px);
+  right: 0;
+  min-width: 175px;
+  background: var(--cream-pure);
+  border: 1.5px solid var(--border);
+  border-radius: 20px;
+  padding: 0.45rem;
+  box-shadow: var(--shadow-md);
+  display: none;
+  flex-direction: column;
+  gap: 0.2rem;
+  z-index: 120;
+  animation: fadeUpSoft 0.16s ease-out;
+}
+
+.topbar-dropdown.open .topbar-dropdown-menu {
+  display: flex;
+}
+
+.topbar-dropdown-item {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  padding: 0.62rem 0.9rem;
+  border-radius: 14px;
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--text);
+  transition: background var(--ease-smooth), color var(--ease-smooth);
+}
+
+.topbar-dropdown-item:hover {
+  background: var(--primary-soft);
+  color: var(--primary);
+}
+
+.topbar-dropdown-item.is-danger {
+  color: var(--danger);
+}
+
+.topbar-dropdown-item.is-danger:hover {
+  background: var(--danger-bg);
+  color: var(--danger-text);
+}
+
 .sidebar-mobile-toggle {
   display: none;
   width: 42px;
@@ -2090,6 +2141,38 @@ textarea.form-control {
 
 .modal-body {
   padding: 1.4rem;
+}
+
+.logout-modal-box {
+  max-width: 420px;
+  animation: fadeUpSoft 0.22s ease-out;
+}
+
+.logout-warning-icon {
+  width: 60px;
+  height: 60px;
+  margin: 0.25rem auto 0.9rem;
+  border-radius: 50%;
+  background: var(--warning-bg);
+  color: var(--warning);
+  border: 3px solid var(--cream-pure);
+  box-shadow: 0 6px 16px rgba(211, 150, 46, 0.2);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.logout-modal-title {
+  margin: 0 0 0.45rem;
+  font-size: 1.2rem;
+  color: var(--text);
+}
+
+.logout-modal-text {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  line-height: 1.55;
 }
 
 .empty-state {

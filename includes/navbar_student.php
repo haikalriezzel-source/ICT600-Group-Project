@@ -5,11 +5,10 @@
 $GLOBALS['in_app_shell']    = true;
 $GLOBALS['in_public_shell'] = false;
 
-$currentFile = basename($_SERVER['PHP_SELF'] ?? '');
-$equipActive = in_array($currentFile, ['browse_equipment.php', 'rent_equipment.php'], true) ? 'active' : '';
-$courtActive = in_array($currentFile, ['browse_courts.php', 'reserve_court.php'], true) ? 'active' : '';
-$reqActive   = in_array($currentFile, ['my_requests.php', 'rental_detail.php', 'reservation_detail.php'], true) ? 'active' : '';
-$profActive  = ($currentFile === 'profile.php') ? 'active' : '';
+$currentFile  = basename($_SERVER['PHP_SELF'] ?? '');
+$browseActive = in_array($currentFile, ['browse_equipment.php', 'rent_equipment.php', 'browse_courts.php', 'reserve_court.php'], true) ? 'active' : '';
+$reqActive    = in_array($currentFile, ['my_requests.php', 'rental_detail.php', 'reservation_detail.php'], true) ? 'active' : '';
+$profActive   = ($currentFile === 'profile.php') ? 'active' : '';
 
 $fullName  = trim(current_user_name()) ?: 'Student';
 $nameParts = preg_split('/\s+/', $fullName);
@@ -33,13 +32,9 @@ $initials  = strtoupper(substr($nameParts[0] ?? 'S', 0, 1) . substr($nameParts[1
     </div>
 
     <nav class="sidebar-nav" aria-label="Student navigation">
-      <a href="<?= e(url('student/browse_equipment.php')) ?>" class="sidebar-link <?= $equipActive ?>">
+      <a href="<?= e(url('student/browse_equipment.php')) ?>" class="sidebar-link <?= $browseActive ?>">
         <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 4h7v7H4V4zm9 0h7v7h-7V4zM4 13h7v7H4v-7zm9 0h7v7h-7v-7z"/></svg>
         <span>Browse</span>
-      </a>
-      <a href="<?= e(url('student/browse_courts.php')) ?>" class="sidebar-link <?= $courtActive ?>">
-        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 4h-1V2h-2v2H8V2H6v2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 16H5V10h14v10z"/></svg>
-        <span>Courts</span>
       </a>
       <a href="<?= e(url('student/my_requests.php')) ?>" class="sidebar-link <?= $reqActive ?>">
         <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2zm-2 10H7v-2h10v2zm-4 4H7v-2h6v2zm4-8H7V7h10v2z"/></svg>
@@ -52,7 +47,7 @@ $initials  = strtoupper(substr($nameParts[0] ?? 'S', 0, 1) . substr($nameParts[1
     </nav>
 
     <div class="sidebar-footer">
-      <a href="<?= e(url('logout.php')) ?>" class="sidebar-logout">
+      <a href="<?= e(url('logout.php')) ?>" class="sidebar-logout" data-logout-confirm>
         <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16 17v-3H9v-4h7V7l5 5-5 5M14 2a2 2 0 0 1 2 2v2h-2V4H5v16h9v-2h2v2a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9z"/></svg>
         <span>Log out</span>
       </a>
@@ -79,8 +74,20 @@ $initials  = strtoupper(substr($nameParts[0] ?? 'S', 0, 1) . substr($nameParts[1
           <span class="notif-dot" aria-hidden="true"></span>
         </a>
 
-        <a href="<?= e(url('student/profile.php')) ?>" class="topbar-icon-btn" title="Profile Settings">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="5" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="12" cy="19" r="2"/></svg>
-        </a>
+        <div class="topbar-dropdown" data-topbar-dropdown>
+          <button type="button" class="topbar-icon-btn" data-dropdown-toggle aria-haspopup="true" aria-expanded="false" title="Account Menu">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="5" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="12" cy="19" r="2"/></svg>
+          </button>
+          <div class="topbar-dropdown-menu" role="menu">
+            <a href="<?= e(url('student/profile.php')) ?>" class="topbar-dropdown-item" role="menuitem">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 12a5 5 0 1 0-5-5 5 5 0 0 0 5 5zm0 2c-4.4 0-8 2.2-8 5v1h16v-1c0-2.8-3.6-5-8-5z"/></svg>
+              <span>Profile</span>
+            </a>
+            <a href="<?= e(url('logout.php')) ?>" class="topbar-dropdown-item is-danger" role="menuitem" data-logout-confirm>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16 17v-3H9v-4h7V7l5 5-5 5M14 2a2 2 0 0 1 2 2v2h-2V4H5v16h9v-2h2v2a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9z"/></svg>
+              <span>Log out</span>
+            </a>
+          </div>
+        </div>
       </div>
     </header>

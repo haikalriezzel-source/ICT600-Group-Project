@@ -120,7 +120,7 @@ $courtCount = (int) $pdo->query("SELECT COUNT(*) FROM facility WHERE facilitySta
               <?php else: ?>
                 <a href="admin/dashboard.php" class="btn btn-primary btn-block">Go to Admin Dashboard</a>
               <?php endif; ?>
-              <a href="logout.php" class="btn btn-outline-danger btn-block">Logout</a>
+              <a href="logout.php" class="btn btn-outline-danger btn-block" data-logout-confirm>Logout</a>
             </div>
           <?php else: ?>
             <div style="text-align:center; margin-bottom:1.1rem;">
